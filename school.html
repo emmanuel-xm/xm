@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glorious Vision University School Portal</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://images.unsplash.com/photo-1581093588401-9ff1f39c37e4?auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      background-position: center;
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(0, 128, 0, 0.85);
+      color: white;
+      padding: 30px 10px;
+      text-align: center;
+    }
+
+    marquee {
+      background-color: rgba(255, 255, 255, 0.8);
+      color: #155724;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2f4f2f;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #4CAF50;
+    }
+
+    main {
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.9);
+    }
+
+    h1, h2 {
+      color: #2f4f2f;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .contact-info a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+
+    .form-container {
+      background-color: #f4fff4;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      background-color: rgba(0, 128, 0, 0.85);
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* 🌐 Mobile Responsive */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header h1 {
+        font-size: 22px;
+      }
+
+      main {
+        padding: 15px;
+      }
+
+      .form-container {
+        padding: 15px;
+      }
+
+      button {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <marquee>📞 Contact +2349052812212 for more info</marquee>
+
+  <header>
+    <h1>👥 Welcome to Glorious Vision University</h1>
+    <p><b>Your online portal for classes, updates, and student life</b></p>
+  </header>
+
+  <nav>
+    <a href="#">🏠 Home</a>
+    <a href="#">👤 About Us</a>
+    <a href="#">📚 Courses</a>
+    <a href="#">📫 Contact</a>
+    <a href="#">👨‍🎓 Student Login</a>
+  </nav>
+
+  <main>
+    <section class="section">
+      <h2>🏫 ABOUT GLORIOUS VISION UNIVERSITY</h2>
+      <p>At Sunrise High, we believe in bright futures. Our mission is to inspire and empower students through a nurturing and dynamic learning environment.</p>
+    </section>
+
+    <section class="section">
+      <h2>📚 OUR COURSES</h2>
+      <ul>
+        <li>💻 Computer Science</li>
+        <li>🧪 Bio-chemistry</li>
+        <li>🤖 Cyber-security</li>
+        <li>⚖ Law</li>
+        <li>👨 Philosophy</li>
+        <li>🧬 Microbiology</li>
+      </ul>
+    </section>
+
+    <section class="section contact-info">
+      <h2>📫 GET IN TOUCH</h2>
+      <p><b>Have questions? We're here to help!</b></p>
+      <p>Email: <a href="mailto:emmanuelxm29@gmail.com">emmanuelxm29@gmail.com</a></p>
+      <p>Phone: <a href="tel:+2349052812212">09052812212</a></p>
+      <p>Visit us: 71, Olowora Road, Ojodu Berger, Lagos</p>
+    </section>
+
+    <section class="section">
+      <h2 style="text-align: center;">🔏 STUDENT LOGIN</h2>
+      <div class="form-container">
+        <form action="#">
+          <label>Enter your student ID and password to access your dashboard:</label><br><br>
+          <label for="student-id">Student ID:</label><br>
+          <input type="text" id="student-id" name="student-id"><br>
+
+          <label for="password">Password:</label><br>
+          <input type="password" id="password" name="password"><br>
+
+          <button type="submit">LOGIN</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Glorious Vision University. All rights reserved.
+  </footer>
+
+</body>
+</html>
